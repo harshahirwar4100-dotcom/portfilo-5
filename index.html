@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name, an aspiring web developer. Projects, skills, education and contact details.">
+  <meta name="theme-color" content="#4f46e5">
+  <meta property="og:title" content="Your Name | Portfolio">
+  <meta property="og:description" content="Projects, skills and education of Your Name.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234f46e5'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EY%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts: Poppins (headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons: Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Apply saved theme immediately to avoid a white flash on load -->
+  <script>
+    try {
+      var saved = localStorage.getItem("theme");
+      var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (saved === "dark" || (!saved && prefersDark)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <a href="#home" class="logo">Your<span>Name</span></a>
+
+    <nav class="nav-links" id="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO / HOME -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Your Name</h1>
+      <h2><span id="typed-role">Aspiring Web Developer</span><span class="cursor" aria-hidden="true">|</span></h2>
+      <p class="lead">I build clean, simple and useful websites.</p>
+      <div class="btn-group">
+        <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Get in touch</a>
+        <a href="resume.pdf" class="btn btn-outline" download="Your-Name-Resume.pdf"><i class="fa-solid fa-download"></i> Resume</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/yourname" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/yourname" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:you@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <!-- Replace profile.svg with your own photo, e.g. profile.jpg -->
+    <img src="profile.svg" alt="Portrait of Your Name" class="profile-img">
+  </section>
+
+  <!-- ABOUT ME -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <p class="about-text">
+      Write 3–4 sentences about yourself here: who you are, what you study or
+      work on, what you enjoy building, and what you want to learn next.
+    </p>
+    <div class="info-grid">
+      <div class="info-card"><i class="fa-solid fa-graduation-cap"></i><h3>Education</h3><p>Your course / college</p></div>
+      <div class="info-card"><i class="fa-solid fa-location-dot"></i><h3>Location</h3><p>Your city, India</p></div>
+      <div class="info-card"><i class="fa-solid fa-lightbulb"></i><h3>Interests</h3><p>Web design, coding</p></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt">
+    <h2 class="section-title">Skills</h2>
+    <ul class="skills-grid">
+      <li><i class="fa-brands fa-html5"></i>HTML</li>
+      <li><i class="fa-brands fa-css3-alt"></i>CSS</li>
+      <li><i class="fa-brands fa-js"></i>JavaScript</li>
+      <li><i class="fa-brands fa-git-alt"></i>Git &amp; GitHub</li>
+      <li><i class="fa-solid fa-puzzle-piece"></i>Problem Solving</li>
+      <li><i class="fa-solid fa-comments"></i>Communication</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Projects</h2>
+    <p class="about-text">A few things I've built. Replace these with your own work.</p>
+
+    <div class="projects-grid">
+
+      <!-- Project 1: copy this whole <article> block to add more projects -->
+      <article class="project-card">
+        <!-- To use a screenshot instead of an icon: <div class="project-thumb"><img src="project1.jpg" alt="..."></div> -->
+        <div class="project-thumb thumb-1"><i class="fa-solid fa-laptop-code"></i></div>
+        <div class="project-body">
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <h3>Personal Portfolio</h3>
+          <p>A responsive portfolio website with dark mode, scroll animations and a validated contact form.</p>
+          <div class="project-links">
+            <a href="https://github.com/yourname/portfolio" target="_blank" rel="noopener" class="btn btn-sm btn-primary"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="https://yourname.github.io/portfolio" target="_blank" rel="noopener" class="btn btn-sm btn-outline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card">
+        <div class="project-thumb thumb-2"><i class="fa-solid fa-cloud-sun"></i></div>
+        <div class="project-body">
+          <div class="tags"><span>JavaScript</span><span>API</span></div>
+          <h3>Weather App</h3>
+          <p>Search any city and see live weather, using a public weather API and clean card-based UI.</p>
+          <div class="project-links">
+            <a href="https://github.com/yourname/weather-app" target="_blank" rel="noopener" class="btn btn-sm btn-primary"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="#" target="_blank" rel="noopener" class="btn btn-sm btn-outline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3: Live Demo is optional, so this card only has GitHub -->
+      <article class="project-card">
+        <div class="project-thumb thumb-3"><i class="fa-solid fa-list-check"></i></div>
+        <div class="project-body">
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <h3>To-Do List</h3>
+          <p>Add, complete and delete tasks, with items saved in the browser using localStorage.</p>
+          <div class="project-links">
+            <a href="https://github.com/yourname/todo-app" target="_blank" rel="noopener" class="btn btn-sm btn-primary"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section alt">
+    <h2 class="section-title">Education</h2>
+
+    <ul class="timeline">
+      <li>
+        <span class="timeline-year">2024 – Present</span>
+        <h3>Your Degree / Course</h3>
+        <p class="institution">Your College or University</p>
+        <p>Short note: key subjects, achievements or your current grade.</p>
+      </li>
+      <li>
+        <span class="timeline-year">2022 – 2024</span>
+        <h3>Higher Secondary (Class XII)</h3>
+        <p class="institution">Your School Name</p>
+        <p>Stream, board and percentage or grade.</p>
+      </li>
+      <li>
+        <span class="timeline-year">2022</span>
+        <h3>Certification</h3>
+        <p class="institution">Course Provider</p>
+        <p>Add any online courses or certificates you have completed.</p>
+      </li>
+    </ul>
+
+    <div class="education-cta">
+      <!-- Put your resume.pdf in the same folder as index.html -->
+      <a href="resume.pdf" class="btn btn-primary" download="Your-Name-Resume.pdf"><i class="fa-solid fa-download"></i> Download Resume</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Contact</h2>
+    <p class="about-text">Want to work together or just say hi?</p>
+    <div class="contact-wrap">
+      <ul class="contact-list">
+        <!-- EDIT: replace "yourname" and the email with your real details -->
+        <li><i class="fa-solid fa-envelope"></i><a href="mailto:you@example.com">you@example.com</a></li>
+        <li><i class="fa-brands fa-linkedin"></i><a href="https://www.linkedin.com/in/yourname" target="_blank" rel="noopener">linkedin.com/in/yourname</a></li>
+        <li><i class="fa-brands fa-github"></i><a href="https://github.com/yourname" target="_blank" rel="noopener">github.com/yourname</a></li>
+      </ul>
+
+      <!-- novalidate: we validate with our own JavaScript for friendlier messages -->
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name">
+          <span class="error-msg" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+          <span class="error-msg" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message..."></textarea>
+          <span class="error-msg" aria-live="polite"></span>
+        </div>
+        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send message</button>
+        <p class="form-success" id="form-success" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Your Name. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
